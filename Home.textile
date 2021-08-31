@@ -44,22 +44,62 @@ Once the repository is created the below page will be shown.
 4. *Github Desktop*
 GitHub Desktop is an application that enables you to interact with GitHub using a GUI instead of the command line or a web browser. GitHub Desktop encourages you and your team to collaborate using best practices with Git and GitHub. You can use GitHub Desktop to complete most Git commands from your desktop with visual confirmation of changes. You can push to, pull from, and clone remote repositories with GitHub Desktop, and use collaborative tools such as attributing commits and creating pull requests.
 
+*Installing Github Desktop*
+
 !https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/Git5.png!
 
-Click on the download button for installing GitHub Desktop.
+Click on the download button to download the application and once the application is downloaded run the application and install the application. Once the application is installed, Sign-in into the Git Desktop application using the credentials we used for signing in to GIT web.
+
  
 !https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/Git6.png! 
-!https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/Git7.png! 
+
+The above page will be shown during the installation. After installation is done clone the repository that was created previously into the local desktop.
+
+
+The below images shows how to clone the repositories. 
+
 !https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/Git8.png! 
 !https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/Git9.png! 
-!https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/web1.png!
-!https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/web2.png! 
-!https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/web3.png! 
+
+With the above step, repository cloning is done to the local folder in the PC. Changes to the files at this location will be shown on opening the GIT desktop and asks for push to origin.
+
+5. *WebStorm IDE setup*
+
+Download the Webstorm IDE and run the downloaded *.exe* file. The below images show how to set up the Webstorm into your local PC. 
+
+!https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/Web1.png!
+
+Click on the install button and select the folder path to install Webstorm as shown below
+!https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/Web2.png! 
+
+Check the required fields in the above screen and click next to go to the next steps.
+
+!https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/Web3.png! 
+
+
 !https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/web4.png! 
+
+In the above image Select the Jetbrains and click install to proceed further. In the below image click on *Do not import Settings* and Click ok.
+
 !https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/web5.png! 
+
+
+ Click on the JB account and login to your JB account. For students, the JB account subscription is free and have to enroll with a university mail ID.
 !https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/web6.png! 
+
+
+Once login Click on continue to proceed further.
 !https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/web7.png! 
+
+
 !https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/web8.png!
+Now click on the new project and create the project at the location we cloned the Git repository. Once the project is created Do the necessary changes to the project.
 !https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/web9.png! 
+
+
+Once the changes are done, Check Git desktop it shows all the changes done in the project. Click on the source add the comments and click *Commit to Main* to commit changes to the main branch of repository.  
 !https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/web10.png! 
+
+
+Once changes are committed click on *Push to Origin* for the changes to get reflected on to the main brach in the git repository.
 !https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/web11.png! 
