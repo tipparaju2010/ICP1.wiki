@@ -28,6 +28,7 @@ Once signed up Click on Sign-in to continue.
 
 2. *SignIn*
 !https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/Git2.png! 
+*Git Sign-In Page*
 
 Above is the Sign-in page for Git. Once signed the page will show a normal page with no repositories. Create a repository like shown below.
 
