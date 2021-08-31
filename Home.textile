@@ -103,3 +103,40 @@ Once the changes are done, Check Git desktop it shows all the changes done in th
 
 Once changes are committed click on *Push to Origin* for the changes to get reflected on to the main brach in the git repository.
 !https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/web11.png! 
+
+5. *Creating New branch*
+
+Click on the arrow on the main and type a new branch name. I typed *DEV* in my case.
+!https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/pull1.png!
+
+Once the new branch is created changes code will be automatically copied to a new branch. 
+!https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/pull2.png!
+
+Open the GitHub click on the Fetch Origin for the changes to get reflected from Git web to Git Desktop. Now select the brach under the Current branch and change it to the new Branch. 
+!https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/pull3.png!
+
+Do the necessary changes for the project in the new branch, Once the changes are done Git desktop will show the places where the changes have been taken place. If you are ok with the changes add comments and click Commit to Dev.
+!https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/pull4.png!
+
+
+Once commit was done click on the Puch to origin to push the changes to the dev branch in the Git Web.
+!https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/pull5.png!
+
+Click on the create a pull request and the browser opens with showing the necessary changes. 
+!https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/pull6.png!
+
+The below Image will be shown by highlighting the comments you added last time in Git desktop.
+!https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/pull7.png!
+
+Click on the create pull request to create the pull request.
+!https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/pull8.png!
+
+Upon clicking the pull request The brach will check for the chances of conflict between the two branches. Once the chances of conflict are null It highlights *Merge pull request*.
+!https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/pull9.png!
+
+
+To review the changes click on the Commits and click on the document you made changes to review the changes.
+!https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/pull10.png!
+
+If you are Ok with the changes click on confirm merge to push the changes to Main branch from Dev. 
+!https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/pull11.png!
