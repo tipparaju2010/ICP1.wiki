@@ -1,0 +1,37 @@
+Welcome to the ICP1 wiki!
+
+This *ICP* is about the basic environment set up for The development of WEB projects. 
+
+*What is GIT?*
+Git is a version control system used for tracking changes in computer files. It is generally used for source code management in software development. This distributed version control tool is used for source code management. It allows multiple developers to work together.It supports non-linear development through its thousands of parallel branches
+
+*Features of Git*
+# Tracks history
+# Free and open source
+# Supports non-linear development
+# Creates backups
+# Scalable
+# Supports collaboration
+# Branching is easier
+# Distributed development
+
+
+
+*Installing GIT*
+
+1. *SignUP*
+ !https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/Git1.png!
+ *Git signup Page*
+
+ Above is the signup page for Git. Once giving the email and password account verification will be done by sending you a link to your Email. Once the link is clicked mail verification will be done successfully and asks you to Sign in.
+Once signed up Click on Signin to continue.
+
+2. *SignIn*
+!https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/Git2.png! 
+
+Above is the signin page for Git. Once signed the page willshow a normal page with no repositories. Create a repository like shown below shown below.
+
+3. *Creating Repository*
+
+!https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/Git3.png! 
+
