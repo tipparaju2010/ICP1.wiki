@@ -29,9 +29,21 @@ Once signed up Click on Signin to continue.
 2. *SignIn*
 !https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/Git2.png! 
 
-Above is the signin page for Git. Once signed the page willshow a normal page with no repositories. Create a repository like shown below shown below.
+Above is the signin page for Git. Once signed the page willshow a normal page with no repositories. Create a repository like shown below.
 
 3. *Creating Repository*
 
 !https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/Git3.png! 
+
+In the above step, I created a repository with the name *ICP1* and made it public so that it will be visible to all. If we click private It will be visible only to you and the users you give permission to.
+
+Once the repository is created the below page will be shown.
+
+!https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/Git4.png! 
+
+4. *Github Desktop*
+GitHub Desktop is an application that enables you to interact with GitHub using a GUI instead of the command line or a web browser. GitHub Desktop encourages you and your team to collaborate using best practices with Git and GitHub. You can use GitHub Desktop to complete most Git commands from your desktop with visual confirmation of changes. You can push to, pull from, and clone remote repositories with GitHub Desktop, and use collaborative tools such as attributing commits and creating pull requests.
+
+!https://github.com/tipparaju2010/ICP1/blob/main/ICP1/ScrenShots/Git5.png!
+
 
